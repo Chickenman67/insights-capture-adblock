@@ -17,10 +17,10 @@ This solution uses a **local ad-interception proxy** that:
 
 1. **Prerequisites**: Ensure [Node.js](https://nodejs.org/) is installed on your system.
 2. **Setup**:
-   - Place `proxy.js` and `run-silent.vbs` inside your Insights Capture installation directory (default: `D:\Games\Insights Capture V3`).
+   - Place `proxy.js` and `run-silent.vbs` inside your Insights Capture installation directory (where `Insights Capture.exe` is located).
 3. **Launch**:
    - Double-click **`run-silent.vbs`** to start the background proxy and launch Insights Capture seamlessly.
-   - You can create a desktop shortcut pointing to `run-silent.vbs` and assign the program's icon (`icon.ico`) to it manually.
+   - You can create a desktop shortcut pointing to `run-silent.vbs` and assign the program's icon (`icon.ico`) to it.
 
 ---
 
