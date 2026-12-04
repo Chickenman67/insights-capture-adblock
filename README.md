@@ -10,6 +10,7 @@ This solution uses a **local ad-interception proxy** that:
 - ✅ **Completely removes ads, house ads, tracking, and AdChoices buttons** by intercepting and null-routing ad SDK requests in real time.
 - ✅ **Consumes virtually 0% CPU and ~30 MB RAM**, ensuring zero impact on your game FPS or performance.
 - ✅ **Runs completely silently** with zero visible command prompt windows.
+- ✅ **Survives App Auto-Updates** by living in a persistent user folder.
 
 ---
 
@@ -17,10 +18,12 @@ This solution uses a **local ad-interception proxy** that:
 
 1. **Prerequisites**: Ensure [Node.js](https://nodejs.org/) is installed on your system.
 2. **Setup**:
-   - Place `proxy.js` and `run-silent.vbs` inside your Insights Capture installation directory (where `Insights Capture.exe` is located).
+   - Create a persistent folder on your computer (for example: `%LOCALAPPDATA%\InsightsAdblock` or `C:\tools\InsightsAdblock`).
+   - Place both `proxy.js` and `run-silent.vbs` inside that folder.
+   - *(This ensures that when Insights Capture updates itself and overwrites its installation directory, your ad blocker files are never deleted).*
 3. **Launch**:
-   - Double-click **`run-silent.vbs`** to start the background proxy and launch Insights Capture seamlessly.
-   - You can create a desktop shortcut pointing to `run-silent.vbs` and assign the program's icon (`icon.ico`) to it.
+   - Double-click **`run-silent.vbs`** to start the background proxy and launch Insights Capture seamlessly without opening any command prompt window.
+   - You can create a desktop shortcut pointing to `run-silent.vbs` and assign the program's official icon (`icon.ico` from your Insights Capture folder) to it.
 
 ---
 
